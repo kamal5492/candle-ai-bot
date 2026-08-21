@@ -1,0 +1,4 @@
+flask>=3.1
+gunicorn>=23
+openai>=1.100
+python-telegram-bot>=22
